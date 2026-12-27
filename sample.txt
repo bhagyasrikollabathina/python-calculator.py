@@ -1,0 +1,5 @@
+Python is a popular programming language.
+Python is easy to learn and easy to use.
+Programming with Python is interesting.
+Python supports data science and artificial intelligence.
+Learning Python helps students develop programming skills.
